@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indonesia in Numbers — National Statistics</title>
+<meta name="description" content="Indonesia in Numbers: population, economy, prices, labour, health, education, regions and trade — real figures with year and source, in one offline site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23d98a1f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='13' font-weight='bold' text-anchor='middle' fill='%2308332f'%3EID%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">ID</span>
+      <span class="brand-text"><strong>Indonesia in Numbers</strong><span>National statistics, in one place</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Sections">
+      <a href="#/" data-route="overview">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/prices" data-route="prices">Prices</a>
+      <a href="#/labour" data-route="labour">Labour</a>
+      <a href="#/health" data-route="health">Health</a>
+      <a href="#/education" data-route="education">Education</a>
+      <a href="#/regions" data-route="regions">Regions</a>
+      <a href="#/trade" data-route="trade">Trade</a>
+      <a href="#/sources" data-route="sources">Sources</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Indonesia in Numbers</strong> — an independent statistics site. Every figure names its year and source on the page where it appears. Figures are rounded; see <a href="#/sources">Sources &amp; methodology</a>.</p>
+    <p>Main sources: BPS — Statistics Indonesia (bps.go.id) · World Bank Open Data · Ministry of Finance · Bank Indonesia. This site is not affiliated with any of them.</p>
+    <p class="foot-note">Works fully offline. No tracking, no cookies, no network requests.</p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
